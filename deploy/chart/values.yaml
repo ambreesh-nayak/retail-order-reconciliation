@@ -1,0 +1,19 @@
+web:
+  image: ""
+  port: 8080
+  healthPath: /
+api:
+  image: ""
+  port: 8081
+  healthPath: /api/health
+  databaseVariable: LAB_DATABASE_URL
+  env: {}
+databaseSecret: industry-db
+minReplicas: 2
+maxReplicas: 6
+autoscale: true
+ingress:
+  enabled: false
+  className: ""
+  hostname: ""
+  tlsSecret: ""

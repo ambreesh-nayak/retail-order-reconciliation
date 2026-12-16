@@ -1,0 +1,16 @@
+{
+  "name": "retail-order-reconciliation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src.jsx --bundle --minify --outfile=app.js"
+  },
+  "dependencies": {
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "esbuild": "0.27.2"
+  }
+}

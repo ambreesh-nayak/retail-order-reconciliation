@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS records (id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY, fields TEXT NOT NULL CHECK (length(fields) <= 4096), state TEXT NOT NULL DEFAULT 'pending', review TEXT CHECK (length(review) <= 4096));

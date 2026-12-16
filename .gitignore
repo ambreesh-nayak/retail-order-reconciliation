@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.sqlite*
+.env
+.venv/
+node_modules/
+web/app.js
+.audit/

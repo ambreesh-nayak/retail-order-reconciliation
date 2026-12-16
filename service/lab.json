@@ -1,0 +1,41 @@
+{
+  "kind": "retail",
+  "title": "Retail order reconciliation",
+  "description": "Match synthetic total cents and settlement states; no payment connections.",
+  "decisions": [
+    "matched",
+    "needs-review"
+  ],
+  "fields": [
+    {
+      "name": "order",
+      "label": "Synthetic order",
+      "example": "ORDER-001",
+      "type": "text"
+    },
+    {
+      "name": "expected",
+      "label": "Expected cents",
+      "example": "2999",
+      "type": "text"
+    },
+    {
+      "name": "observed",
+      "label": "Observed cents",
+      "example": "2999",
+      "type": "text"
+    },
+    {
+      "name": "expected_status",
+      "label": "Expected state",
+      "example": "captured",
+      "type": "text"
+    },
+    {
+      "name": "observed_status",
+      "label": "Observed state",
+      "example": "captured",
+      "type": "text"
+    }
+  ]
+}
