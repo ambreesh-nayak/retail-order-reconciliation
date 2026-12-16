@@ -200,4 +200,4 @@ if __name__ == "__main__":
         raise SystemExit("Set LAB_DATABASE_URL")
     if os.getenv("LAB_INIT_SCHEMA") == "1":
         init()
-    ThreadingHTTPServer(("0.0.0.0", int(os.getenv("PORT", "8081"))), Handler).serve_forever()
+    ThreadingHTTPServer((os.getenv("LAB_BIND_HOST", "127.0.0.1"), int(os.getenv("PORT", "8081"))), Handler).serve_forever()
